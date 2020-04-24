@@ -1,0 +1,31 @@
+Here I will finish my final project. 
+
+To be more specific, I will do some r-process calculations with a constant entropy and a entropy generation calculation. I will try to analyse the importance of entropy.
+
+### **Compare the output abundances of this two calculation**
+
+The left one is constant entropy, the right one is the calculation with entropy generation but without beta decay process. Just from the output abundances I cannot see any change with and without entropy generation.
+<center class="half">
+  <img src="https://github.com/mengkel/CourseWork/blob/master/Data/cst_s_abunds.png" width="350"/><img src="https://github.com/mengkel/CourseWork/blob/master/Data/abunds_s_nobeta.png" width="350"/>
+</center>
+
+### Compare the entropy per nucleon
+These two figures are created from the output files of the above calculations. From the left we can see the entropy is 68/k and the right one's entropy increase from 68/k to almost 80/k.
+<center class="half">
+  <img src="https://github.com/mengkel/CourseWork/blob/master/Data/entropy-t.png" width="350"/><img src="https://github.com/mengkel/CourseWork/blob/master/Data/entropy-generation.png" width="350"/>
+</center>
+
+### What's the constitutes of a constant entropy
+
+Here I compute the detailed constitutes of the constant entropy(with high and low values) in a exponential model. This calculation start with NSE, the detailed evolutions can be seen from these two graphs 
+<center class="half">
+  <img src="https://github.com/mengkel/CourseWork/blob/master/Data/entropy-details.png" width="350"/><img src="https://github.com/mengkel/CourseWork/blob/master/Data/low_entropy_details.png" width="350"/>
+</center>
+
+### What's the abundances of the calculation of a constant entropy with different values 
+
+From these two graphs we can see, the left one has a high entropy value, its final abundances are dominated by light particles. And the right one with low entropy value, its abundances are dominated by heavier elements, almost no H and He particles to maintains a low entropy. 
+<center class="half">
+  <img src="https://github.com/mengkel/CourseWork/blob/master/Data/high-entropy-abunds.png" width="350"/><img src="https://github.com/mengkel/CourseWork/blob/master/Data/low_entropy_abunds.png" width="350"/>
+</center>
+
