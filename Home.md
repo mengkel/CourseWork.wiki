@@ -1,6 +1,6 @@
 Here I will finish my final project. 
 
-To be more specific, I will do some r-process calculations with a constant entropy and a entropy generation calculation. I will try to analyse the importance of entropy.
+To be more specific, I will do some r-process calculations with a constant entropy and a entropy generation calculation. I will try to analyse the importance of entropy. 
 
 ### **Compare the output abundances of this two calculation**
 
@@ -28,4 +28,6 @@ From these two graphs we can see, the left one has a high entropy value, its fin
 <center class="half">
   <img src="https://github.com/mengkel/CourseWork/blob/master/Data/high-entropy-abunds.png" width="350"/><img src="https://github.com/mengkel/CourseWork/blob/master/Data/low_entropy_abunds.png" width="350"/>
 </center>
+
+**All plots and movies can be found in [here](https://github.com/mengkel/CourseWork/tree/master/Data).**
 
