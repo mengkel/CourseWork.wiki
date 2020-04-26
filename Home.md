@@ -11,7 +11,7 @@ From these two graph, we know that the change of mass density and temperature in
 
 ### Compare the entropy per nucleon
 This created from the output files of these two calculations. From the graph we can see the entropy is 68/k when we keep the entropy constant, and with entropy generation one increase from 68/k to almost 80/k.
-<center class="half">
+<center>
   <img src="https://github.com/mengkel/CourseWork/blob/master/compare/compare%20entropy.png" width="450"/>
 </center>
 
