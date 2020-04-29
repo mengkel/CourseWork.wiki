@@ -32,14 +32,14 @@ In order to know the detailed distribution of these two calculation, I plot thos
 
 Here I compute the detailed constitutes of the constant entropy(with high and low values) in a exponential model. This calculation start with NSE, the detailed evolutions can be seen from these two graphs 
 <center class="half">
-  <img src="https://github.com/mengkel/CourseWork/blob/master/Data/entropy-details.png" width="350"/><img src="https://github.com/mengkel/CourseWork/blob/master/Data/low_entropy_details.png" width="350"/>
+  <img src="https://github.com/mengkel/CourseWork/blob/master/Data/entropy-68-ye-0.2.png" width="350"/><img src="https://github.com/mengkel/CourseWork/blob/master/Data/entropy-1-ye-0.2.png" width="350"/>
 </center>
 
 ### What's the abundances of the calculation of a constant entropy with different values 
 
 From these two graphs we can see, the left one has a high entropy value, its final abundances are dominated by light particles. And the right one with low entropy value, its abundances are dominated by heavier elements, almost no H and He particles to maintains a low entropy. 
 <center class="half">
-  <img src="https://github.com/mengkel/CourseWork/blob/master/Data/high-entropy-abunds.png" width="350"/><img src="https://github.com/mengkel/CourseWork/blob/master/Data/low_entropy_abunds.png" width="350"/>
+  <img src="https://github.com/mengkel/CourseWork/blob/master/compare/compare_abunda.png" width="450"/>
 </center>
 
 **All plots and movies can be found in [here](https://github.com/mengkel/CourseWork/tree/master/Data).**
