@@ -1,31 +1,28 @@
-Here I will finish my final project. 
+Here I will finish my final project and keep update until I fully understand this concept. 
 
 To be more specific, I will do some r-process calculations with a constant entropy and a entropy generation calculation. I will try to analyse the importance of entropy. 
 let's first compare the evolution of mass density and temperature.
 ### Compare the mass density and temperature
-From these two graph, we know that the change of mass density and temperature in these two calculations is almost the same.
+From these two graph, we know that the change of mass density in these two calculations is almost the same. Decrease exponentially in the first 0.035 second, and then falls down smoothly. As for the temperature,these two calculation have the same decrease pattern, but the one with energy generation has a slightly high temperature.
 
 <center class="half">
-  <img src="https://github.com/mengkel/CourseWork/blob/master/compare/compare%20density.png" width="350"/><img src="https://github.com/mengkel/CourseWork/blob/master/compare/compare%20t9.png" width="350"/>
+  <img src="https://github.com/mengkel/CourseWork/blob/master/correction/compare_mass.png" width="350"/><img src="https://github.com/mengkel/CourseWork/blob/master/correction/compare_t9.png" width="350"/>
 </center>
 
 ### Compare the entropy per nucleon
-This created from the output files of these two calculations. From the graph we can see the entropy is 68/k when we keep the entropy constant, and with entropy generation one increase from 68/k to almost 80/k.
+From this graph we can see that the entropy without entropy generation is indeed a  constant line while the other one ascents from 7.2 to 13.2. This obvious increase in entropy is due to the binding energy released to the system and nucleosynthesis reactions, when the system reaches NSE, the entropy keeps in a constant number.  
 <center>
-  <img src="https://github.com/mengkel/CourseWork/blob/master/compare/compare%20entropy.png" width="450"/>
+  <img src="https://github.com/mengkel/CourseWork/blob/master/correction/compare_entropy.png" width="450"/>
 </center>
 
 ### **Compare the output abundances of this two calculation**
 
-The left one is constant entropy, the right one is the calculation with entropy generation but without beta decay process. we cannot see more details about the abundances, but it is clear that both show the characteristic peaks of r-process abundances. 
-<center class="half">
-  <img src="https://github.com/mengkel/CourseWork/blob/master/Data/cst_s_abunds.png" width="350"/><img src="https://github.com/mengkel/CourseWork/blob/master/Data/abunds_s_nobeta.png" width="350"/>
-</center>
+From the figure below we can see the different abundance distribution in these two calculations. The blue curve indicates the abundance of a constant entropy calculation, which shows that the abundance almost does not have light particles (say Hydrogen and Helium) to keep the system in a low entropy environment. Also we notice that there are very massive particles (A > 200) in constant entropy calculation which is missed in entropy generation calculation.
+ 
+In entropy generation calculation, there are lots of Hydrogen and Helium particles which are not captured by neutron to maintain the high entropy value, and the abundances with atomic number between 80 to 140 is apparently higher than the results in constant entropy calculation. 
 
-### More detail about the abundances
-In order to know the detailed distribution of these two calculation, I plot those two to one graph. From the left, we can see there is a small difference in their distribution. And from the right plot, we can clearly see that in relatively light particles part,entropy generation calculation has a higher abundance ratio. However in relatively heavier elements part, the abundances of entropy generation calculation is lower than the constant entropy calculation. Which kindly make sense, because with entropy increase, the abundances distribution in entropy generation calculation should stay more on light particles to maintain the high entropy.
 <center class="half">
-  <img src="https://github.com/mengkel/CourseWork/blob/master/compare/two_abunds_full.png" width="350"/><img src="https://github.com/mengkel/CourseWork/blob/master/compare/two_abunds_part.png" width="350"/>
+  <img src="https://github.com/mengkel/CourseWork/blob/master/correction/compare_abunds.png" width="450"/>
 </center>
 
 ### What's the constitutes of a constant entropy
