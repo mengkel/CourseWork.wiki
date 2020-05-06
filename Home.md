@@ -19,7 +19,7 @@ From this graph we can see that the entropy without entropy generation is indeed
 
 From the figure below we can see the different abundance distribution in these two calculations. The blue curve indicates the abundance of a constant entropy calculation, almost no light particles (say Hydrogen and Helium) appearing to keep the system in a low entropy environment. Also we notice that there are very massive particles (A > 200) in constant entropy calculation which is missed in entropy generation calculation.
  
-In entropy generation calculation, there are lots of Hydrogen and Helium particles which are not captured by neutron to maintain the high entropy environment, and the abundances with atomic number between 80 to 140 is apparently higher than the results in constant entropy calculation, which kindly makes sense because plenty of middle mass particles is a good way to keep in a relatively higher entropy. 
+In entropy generation calculation, there are lots of Hydrogen and Helium particles which are not captured by neutron to maintain the high entropy environment, and the abundances with atomic number between 80 to 140 is apparently higher than the results in constant entropy calculation, which kindly makes sense because plenty of middle mass particles distribution is a good way to keep in a relatively higher entropy. 
 
 <center class="half">
   <img src="https://github.com/mengkel/CourseWork/blob/master/correction/compare_abunds.png" width="450"/>
