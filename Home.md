@@ -33,7 +33,7 @@ In order to know how important the initial entropy is, I choose to change the in
   <img src="https://github.com/mengkel/CourseWork/blob/master/correction/rho2_entropy.png" width="350"/><img src="https://github.com/mengkel/CourseWork/blob/master/correction/rho10_s.png" width="350"/>
 </center>
 
-From these two figure, the left one in double initial mass density while the right one is 10 times initial mas density.Here we can see the initial entropy indeed from 7.2/k decrease to 5.8/k and then to 4.3/k.
+From these two figure, the left one in double initial mass density while the right one is 10 times initial mas density.Here we can see the initial entropy indeed from 7.2/k decrease to 5.8/k and then to 4.3/k. And from the  x axis, we know that the left one spends 1.5 second to reach NSE,while the right one with lower entropy spends almost 3 second to get the NSE. 
 
 Then, lets see the change of final abundance
 <center class="half">
