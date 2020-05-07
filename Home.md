@@ -25,6 +25,34 @@ In entropy generation calculation, there are lots of Hydrogen and Helium particl
   <img src="https://github.com/mengkel/CourseWork/blob/master/correction/compare_abunds.png" width="450"/>
 </center>
 
+### What if I increase the initial mass density
+
+In order to know how important the initial entropy is, I choose to change the initial mass density which in turn leads to the change of initial entropy. What I did is double the initial mass density <img src="http://chart.googleapis.com/chart?cht=tx&chl= \rho_0" style="border:none;"> and <img src="http://chart.googleapis.com/chart?cht=tx&chl= \rho_1" style="border:none;">, then 10 times the initial mass density <img src="http://chart.googleapis.com/chart?cht=tx&chl= \rho_0" style="border:none;"> and <img src="http://chart.googleapis.com/chart?cht=tx&chl= \rho_1" style="border:none;">. The following is the output entropy change and abundances change.
+
+<center class="half">
+  <img src="https://github.com/mengkel/CourseWork/blob/master/correction/rho2_entropy.png" width="350"/><img src="https://github.com/mengkel/CourseWork/blob/master/correction/rho10_s.png" width="350"/>
+</center>
+
+From these two figure, the left one in double initial mass density while the right one is 10 times initial mas density.Here we can see the initial entropy indeed from 7.2/k decrease to 5.8/k and then to 4.3/k.
+
+Then, lets see the change of final abundance
+<center class="half">
+  <img src="https://github.com/mengkel/CourseWork/blob/master/correction/rho2_abs.png" width="350"/><img src="https://github.com/mengkel/CourseWork/blob/master/correction/rho10_abs.png" width="350"/>
+</center>
+
+Similarly, the left one is double and the right one is 10 times the initial mass density. The abundances distribution have an obvious shift from light particles to heavier particles. For now, I am interested in comparing the entropy generation calculation with different initial entropy.
+
+### Compare entropy generation calculation
+
+I first prefer to compare the temperature and entropy change rate.
+<center class="half">
+  <img src="https://github.com/mengkel/CourseWork/blob/master/correction/three-t9.png" width="350"/><img src="https://github.com/mengkel/CourseWork/blob/master/correction/three-s.png" width="350"/>
+</center>
+
+From the left one, we know the temperature change rate increase with initial mass density increase and finally stay at a relatively high temperature state. However, the entropy change rate goes down with initial mass density increase. Which is reasonable due to the reason that <img src="http://chart.googleapis.com/chart?cht=tx&chl= \frac{d(s/k)}{dt}=\frac{1}{kT}\frac{dq}{dt}" style="border:none;">
+ 
+Besides, I notice that   
+
 ### What's the constitutes of a constant entropy
 
 Here I compute the detailed constitutes of the constant entropy(with high and low values) in a exponential model. This calculation start with NSE, the detailed evolutions can be seen from these two graphs 
