@@ -49,9 +49,17 @@ I first prefer to compare the temperature and entropy change rate.
   <img src="https://github.com/mengkel/CourseWork/blob/master/correction/three-t9.png" width="350"/><img src="https://github.com/mengkel/CourseWork/blob/master/correction/three-s.png" width="350"/>
 </center>
 
-From the left one, we know the temperature change rate increase with initial mass density increase and finally stay at a relatively high temperature state. However, the entropy change rate goes down with initial mass density increase. Which is reasonable due to the reason that <img src="http://chart.googleapis.com/chart?cht=tx&chl= \frac{d(s/k)}{dt}=\frac{1}{kT}\frac{dq}{dt}" style="border:none;">
+From the left one, we know the temperature change rate increase with initial mass density increase and finally stay at a relatively high temperature state. However, the entropy change rate goes down with initial mass density increase. Which is reasonable due to the reason that <img src="http://chart.googleapis.com/chart?cht=tx&chl= \frac{d(s/k)}{dt}=\frac{1}{kT}\frac{dq}{dt}" style="border:none;">. And also <img src="http://chart.googleapis.com/chart?cht=tx&chl= \frac{dq}{dt}=\frac{-3x^2\sigma T^4}{\rho_0 N_A R_0}" style="border:none;">.In the same time, if T is larger, the entropy change rate would be larger.  
  
-Besides, I notice that   
+Besides, I notice that with a higher initial entropy, it takes less time to reach the NSE.
+
+Now let's look at the final abundance distribution with entropy generation but different initial entropy. Mainly because the difference of abundance with atomic larger than 100 is not so clear, so I will compare the abundances with mass number less than 100. 
+
+<center class="half">
+  <img src="https://github.com/mengkel/CourseWork/blob/master/correction/three-abs-part.png" width="450"/>
+</center>
+
+From this figure, we can clearly see the abundance shift from light particle to heavier particles with initial entropy falling down.
 
 ### What's the constitutes of a constant entropy
 
