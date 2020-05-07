@@ -25,7 +25,7 @@ In entropy generation calculation, there are lots of Hydrogen and Helium particl
   <img src="https://github.com/mengkel/CourseWork/blob/master/correction/compare_abunds.png" width="450"/>
 </center>
 
-### What if I increase the initial mass density
+### What if I decrease the initial entropy
 
 In order to know how important the initial entropy is, I choose to change the initial mass density which in turn leads to the change of initial entropy. What I did is double the initial mass density <img src="http://chart.googleapis.com/chart?cht=tx&chl= \rho_0" style="border:none;"> and <img src="http://chart.googleapis.com/chart?cht=tx&chl= \rho_1" style="border:none;">, then 10 times the initial mass density <img src="http://chart.googleapis.com/chart?cht=tx&chl= \rho_0" style="border:none;"> and <img src="http://chart.googleapis.com/chart?cht=tx&chl= \rho_1" style="border:none;">. The following is the output entropy change and abundances change.
 
