@@ -61,6 +61,11 @@ Now let's look at the final abundance distribution with entropy generation but d
 
 From this figure, we can clearly see the abundance shift from light particle to heavier particles with initial entropy falling down.
 
+### Mass fraction of light particles n,p,he4
+<center class="half">
+  <img src="https://github.com/mengkel/CourseWork/blob/master/correction/two%20in%20one.png" width="450"/>
+</center>
+
 ### What's the constitutes of a constant entropy
 
 Here I compute the detailed constitutes of the constant entropy(with high and low values) in a exponential model. This calculation start with NSE, the detailed evolutions can be seen from these two graphs 
