@@ -36,7 +36,29 @@ From the figure above, we could see the entropy change of different kinds of par
  
 I need a little more time to understand this figure.
 
+### Final Abundance
 
+Now,let's see the final abundance of this calculation.I also compared the entropy generation and constant entropy calculations.
 
- 
+<center class="half">
+  <img src="https://github.com/mengkel/CourseWork/blob/master/chunk/abunds.png" width="450"/>
+</center>  
+
+We can see a clear difference in these two calculations. With a high entropy, the abundances will more stay at middle mass elements while low entropy environment particles prefer to live in high mass region to keep a relatively low entropy. One more thing to notice here is lot of particles are extremely neutron rich (A=273,274). So it's time to add fission to my calculation.
+
+### Compare abundance with fission and without fission calculation 
+In order to make the fission nuclei abundant enough during the calculation, I change the rsp file to make it more neutron rich(Ye=0.05). Then I need to create a fission network. I followed my advisor's [post](https://sourceforge.net/u/mbradle/blog/2018/11/adding-fission-to-an-r-process-calculation/).When I finish this step:
+
+**../libnucnet/print_valid_reactions net_with_fission.xml "" "[source[contains(.,'fission')]]"**
+
+I then started to run the calculation, at begin, I can not see any difference of these two calculation, but then when I limit the nuc_xpath to 273, I got a clear difference in their abundance.
+
+<center class="half">
+  <img src="https://github.com/mengkel/CourseWork/blob/master/fission/compare_fission.png" width="450"/>
+</center>  
+
+From this figure, we know that if no fission in my calculation,lots of nuclei will go to a very high mass region and then wait for beta decay. However, if we include fission, the high mass nuclei will fission spontaneously or induced by neutron emission. So, we can see more and more nuclei are middle mass particles.
+
+As for the reason why our initial calculation did not work, I first created my fission network including fission nuclei (89,273) and (90,284). The closed shell is at N = 184, so (90,284) was not on the closed shell.  The r-process path got stuck at the closed shell at Z = 90, A = 274 because the temperature stayed high, so the Z = 90 nuclei did not fission.  The Z = 89, A = 273 had beta decay faster than fission, so they hardly fissioned at all.  By making Z = 89, A = 273 the top of the network, we prevented the Z = 89, A = 273 nuclei from beta decaying. They had to fission. That's the reason we can see the clear fission results later. I also made a movie to show the abundance during the calculation.
+From this [movie](https://github.com/mengkel/CourseWork/blob/master/fission/chunk-no-fission.mp4) we can see the abundance evolution without fission, while this [movie](https://github.com/mengkel/CourseWork/blob/master/fission/chunk-with-fission.mp4) show the fission.
 
