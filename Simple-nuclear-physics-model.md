@@ -1,0 +1,1 @@
+With our simple nuclear physics model, we can know lot of detailed information about the r-process nucleosynthesis. Here I will show some of our recent work. I will not show the detailed calculation process, rather focus more on the interpretation of our calculated results.
